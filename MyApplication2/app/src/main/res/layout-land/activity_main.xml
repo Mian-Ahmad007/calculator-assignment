@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="8dp">
+
+    <!-- Display -->
+    <TextView
+        android:id="@+id/display"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:gravity="end|bottom"
+        android:padding="12dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/buttons_grid"/>
+
+    <!-- Buttons Grid -->
+    <GridLayout
+        android:id="@+id/buttons_grid"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:columnCount="7"
+        android:rowCount="5"
+        android:alignmentMode="alignMargins"
+        android:rowOrderPreserved="false"
+        android:columnOrderPreserved="false"
+        android:useDefaultMargins="true"
+        app:layout_constraintTop_toBottomOf="@id/display"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Row 1: sin, cos, tan, AC, +/-, %, ÷ -->
+        <TextView
+            android:text="sin" android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center" android:background="@drawable/button_dark"
+            android:onClick="onSinClick"/>
+        <TextView android:text="cos" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onCosClick"/>
+        <TextView android:text="tan" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onTanClick"/>
+        <TextView android:text="AC" android:textSize="16sp"
+            android:textColor="#000000" android:gravity="center"
+            android:background="@drawable/button_gray" android:onClick="onClearClick"/>
+        <TextView android:text="+/-" android:textSize="16sp"
+            android:textColor="#000000" android:gravity="center"
+            android:background="@drawable/button_gray" android:onClick="onPlusMinusClick"/>
+        <TextView android:text="%" android:textSize="16sp"
+            android:textColor="#000000" android:gravity="center"
+            android:background="@drawable/button_gray" android:onClick="onPercentClick"/>
+        <TextView android:text="÷" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_orange" android:onClick="onOperatorClick"/>
+
+        <!-- Row 2: log, ln, √, 7, 8, 9, × -->
+        <TextView android:text="log" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onLogClick"/>
+        <TextView android:text="ln" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onLnClick"/>
+        <TextView android:text="√" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onSqrtClick"/>
+        <TextView android:text="7" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="8" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="9" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="×" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_orange" android:onClick="onOperatorClick"/>
+
+        <!-- Row 3: x², x!, π, 4, 5, 6, − -->
+        <TextView android:text="x²" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onSquareClick"/>
+        <TextView android:text="x!" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onFactorialClick"/>
+        <TextView android:text="3.14" android:textSize="16sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="4" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="5" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="6" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="−" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_orange" android:onClick="onOperatorClick"/>
+
+        <!-- Row 4: 1, 2, 3, + -->
+        <View android:layout_width="0dp" android:layout_height="0dp"/>
+        <TextView android:text="1" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="2" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="3" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="+" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_orange" android:onClick="onOperatorClick"/>
+
+        <!-- Row 5: 0, ., = -->
+        <View android:layout_width="0dp" android:layout_height="0dp"/>
+        <TextView android:text="0" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onNumberClick"/>
+        <TextView android:text="." android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_dark" android:onClick="onDecimalClick"/>
+        <TextView android:text="=" android:textSize="20sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@drawable/button_orange" android:onClick="onEqualsClick"/>
+
+    </GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
